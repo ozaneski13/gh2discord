@@ -15,7 +15,10 @@ tests inject a fake transport into `GitHubClient` (`tests/test_github.py`),
 CLI tests replace `cli._client` with a fake client (`tests/test_cli.py`),
 and transport-level tests may use a loopback-only server on 127.0.0.1
 (`tests/test_security.py`). POSIX-only tests (file modes) are skipped on
-Windows and run in the Ubuntu and macOS CI jobs.
+Windows and run in the Ubuntu CI jobs.
+
+macOS is not part of the automatic CI runs. Start the `tests-macos` workflow by
+hand (Actions tab, or `gh workflow run tests-macos`) before a release.
 
 ## Hash-pinned CI dependencies
 
